@@ -1,11 +1,12 @@
 import Link from "next/link";
+import VideoResume from "@/components/video-resume";
 import { ArrowUpRight, Github, Linkedin, Mail, Cpu, Braces, Workflow, Database, BookOpen, Lightbulb, FlaskConical, Bug, Rocket, BriefcaseBusiness } from "lucide-react";
 import { profile, skills, experience, education, projects, uniqueSections, blogIdeas } from "@/data/portfolio";
 
 const icons = [Cpu, Bug, Rocket, BookOpen, Lightbulb, FlaskConical];
 export default function Home() {
   return <main>
-    <nav className="nav wrap"><Link className="brand" href="#">UM<span>.</span></Link><div className="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#lab">Engineering Lab</a><a href="#contact" className="nav-cta">Contact ↗</a></div></nav>
+    <nav className="nav wrap"><div className="nav-brand-group"><Link className="brand" href="#">UM<span>.</span></Link><VideoResume /></div><div className="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#lab">Engineering Lab</a><a href="#contact" className="nav-cta">Contact ↗</a></div></nav>
     <section className="hero wrap">
       <div className="hero-copy"><div className="eyebrow"><span className="status-dot"/> {profile.availability}</div>
         <p className="kicker">HELLO, I’M {profile.name.toUpperCase()}</p>
